@@ -1,6 +1,7 @@
 ## Code style
 
 * Use Elixir formatter (`mix format`). `.formatter.exs` should contain `:membrane_core` in `:import_deps`.
+* Use Dialyzer (via `:dialyxir` dependency and `mix dialyzer` command) and make sure it shows no warnings.
 * Indent with 2 spaces, use `LF` as end of line and `utf-8` encoding
 * For native code, use `clang-format` with config (`.clang-format`):
   ```
