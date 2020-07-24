@@ -1,1 +1,1 @@
-Welcome to the membrane-core wiki!
+Welcome to the Membrane Framework wiki!
