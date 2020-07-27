@@ -1,6 +1,12 @@
 ## General rules
 
 Here are a couple of points to remember when starting development in Membrane:
+* The task author is responsible for watching over it:
+  - asking for needed resources/explanation/help
+  - keeping it in the proper place in the kanban
+  - assigning reviewers and making sure they remember about the review
+  - merging pull requests
+  - transferring the task to someone else if necessary.
 * When moving a task from "Backlog" to "To do" replace any notes with an issue in the proper repo and assign yourself.
 * Create a branch with a meaningful name
 * You can open a draft PR right away.
@@ -12,9 +18,10 @@ Here are a couple of points to remember when starting development in Membrane:
 * When reviewer requests fixes, refer to each comment in at least one of the following ways:
   * Fix the problem and add a 'done' reply if GitHub doesn't mark it as 'outdated'.
   * Start a discussion or ask for an explanation in a reply.
-  * If a comment requests new, big features, suggest moving that to a separate PR. Remember to create an issue for that and pin it to the proper column in the project.
+  * If a comment requests new, big features, suggest moving that to a separate PR. Remember to create an issue for that and pin it to the proper column in the kaban.
   
   Remember to watch for comments accidentally marked as outdated and don't mark someone else's comments as resolved.
+* When you consider all the comments fixed, re-request the review.
 * Do not force push changes to the reviewed commits - this breaks 'changes since last review' functionality on GH
 * Always remove your branch after merging the PR. It should happen automatically. If not, enable that in settings (or ask someone with permissions to do this)
 
