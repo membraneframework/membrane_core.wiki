@@ -18,7 +18,7 @@ Here are a couple of points to remember when starting development in Membrane:
 * When reviewer requests fixes, refer to each comment in at least one of the following ways:
   * Fix the problem and add a 'done' reply if GitHub doesn't mark it as 'outdated'.
   * Start a discussion or ask for an explanation in a reply.
-  * If a comment requests new, big features, suggest moving that to a separate PR. Remember to create an issue for that and pin it to the proper column in the kaban.
+  * If a comment requests new, big features, suggest moving that to a separate PR. Remember to create an issue for that and pin it to the proper column in the kanban.
   
   Remember to watch for comments accidentally marked as outdated and don't mark someone else's comments as resolved.
 * When you consider all the comments fixed, re-request the review.
