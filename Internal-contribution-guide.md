@@ -36,7 +36,7 @@ Here are a couple of points to remember when starting development in Membrane:
 
 1. Make sure the repo has proper README with usage example, docs and no dependencies from Git repos
 1. [If updating] Bump package version according to [Semantic Versioning](https://semver.org) in `mix.exs` and `README.md`
-1. Checkout to `master`, make sure there are no changes (via `git status`)
+1. Checkout to `master`, make sure there are no uncommitted changes (via `git status`)
 1. Run `mix hex.publish`. Publish under `membraneframework` organization (you need an account on hex.pm added to this organization)
 1. Add tag in format `v0.0.0` matching package version (`git tag v0.0.0`)
 1. [IMPORTANT!] Push the tag to repo (`git push --tags`)
