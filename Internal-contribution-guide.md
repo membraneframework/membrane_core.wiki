@@ -31,6 +31,7 @@ Here are a couple of points to remember when starting development in Membrane:
 * The plugin should contain one or more elements related to the same format/protocol (e.g. H264 plugin may contain decoder, encoder and parser)
 * One plugin should only depend on at most one native library, so if you need separate libraries for decoder and encoder each should be a separate plugin
 * When starting development you should create new repo based on https://github.com/membraneframework/membrane_template_plugin, enable CI and create a branch (often called `develop`) and follow the usual steps.
+* Place your plugin in the [packages list](https://membraneframework.org/guide/v0.5/packages.html) with `[In progress]` tag.
 
 ## Releasing a package
 
@@ -41,3 +42,4 @@ Here are a couple of points to remember when starting development in Membrane:
 1. Add tag in format `v0.0.0` matching package version (`git tag v0.0.0`)
 1. [IMPORTANT!] Push the tag to repo (`git push --tags`)
 1. Create a release on GitHub (go to tags, click three dots button and then create release). Add some release notes.
+1. Update the repository description and the [packages list](https://membraneframework.org/guide/v0.5/packages.html).
