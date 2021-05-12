@@ -1,7 +1,7 @@
 ## General rules
 
 Here are a couple of points to remember when starting development in Membrane:
-* The task author is responsible for watching over it:
+* The task assignee is responsible for watching over it:
   - asking for needed resources/explanation/help
   - keeping it in the proper place in the kanban
   - assigning reviewers and making sure they remember about the review
