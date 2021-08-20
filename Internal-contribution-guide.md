@@ -16,7 +16,7 @@ Here are a couple of points to remember when starting development in Membrane:
 * When finished, make a self-review before assigning a reviewer.
 * Assign a reviewer. Ask during the stand-up meeting who can do the review. You need at least one approval from one of the core team members and passing CI tests to merge new features.
 * When reviewer requests fixes, refer to each comment in at least one of the following ways:
-  * Fix the problem and add a 'done' reply if GitHub doesn't mark it as 'outdated'.
+  * Fix the problem. GitHub usually detects that and automatically marks the comment as 'outdated', but if it doesn't, add a 'done' reply.
   * Start a discussion or ask for an explanation in a reply.
   * If a comment requests new, big features, suggest moving that to a separate PR. Remember to create an issue for that and pin it to the proper column in the kanban.
   
