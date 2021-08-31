@@ -51,7 +51,7 @@ Here are a couple of points to remember when starting development in Membrane:
 1. Write in README.md that package has been moved like [here](https://hexdocs.pm/membrane_element_file/readme.html)
 1. Update bugfix version in `mix.exs` e.g. from `0.3.0` to `0.3.1`
 1. Run `mix hex.publish`. Publish under the `membraneframework` organization (you need an account on hex.pm added to this organization)
-1. Retire package with `mix hex.retire old_package_app version_with_updated_bugifx renamed --message "Renamed to new_package_app`
+1. Retire package with `mix hex.retire old_package_app version_with_updated_bugifx renamed --message "Renamed to new_package_app"`
 1. Don't push these changes to GitHub. Run `git checkout -f master`
 1. Update minor version of the renamed package and release it according to the [Releasing a package](#releasing-a-package) section
 1. Rename the GitHub repo
