@@ -53,4 +53,5 @@ Here are a couple of points to remember when starting development in Membrane:
 1. Run `mix hex.publish`. Publish under `membraneframework` organization (you need an account on hex.pm added to this organization)
 1. Retire package with `mix hex.retire old_package_app version_with_updated_bugifx renamed --message "Renamed to new_package_app`
 1. Don't push these changes to the github. Run `git checkout -f master`
-1. Update minor version of renamed package and release
+1. Update minor version of renamed package and release according to [Releasing a package](#releasing-a-package) section
+1. Rename GitHub repository
