@@ -31,17 +31,17 @@ Here are a couple of points to remember when starting development in Membrane:
 * The plugin should contain one or more elements related to the same format/protocol (e.g. H264 plugin may contain decoder, encoder and parser)
 * One plugin should only depend on at most one native library, so if you need separate libraries for decoder and encoder each should be a separate plugin
 * When starting development you should create new repo based on https://github.com/membraneframework/membrane_template_plugin, enable CI and create a branch (often called `develop`) and follow the usual steps.
-* Place your plugin in the [packages list](https://membraneframework.org/guide/v0.5/packages.html) with `[In progress]` tag.
+* Place your plugin in the [packages list](https://membraneframework.org/guide/v0.5/packages.html) with the `[In progress]` tag.
 
 ## Releasing a package
 
-1. Make sure the repo has proper README with usage example, docs and no dependencies from Git repos
+1. Make sure the repo has proper README with a usage example, docs and no dependencies from Git repositories
 1. [If updating] Bump package version according to [Semantic Versioning](https://semver.org) in `mix.exs` and `README.md`
 1. Checkout to `master`, make sure there are no uncommitted changes (via `git status`)
 1. Run `mix hex.publish`. Publish under `membraneframework` organization (you need an account on hex.pm added to this organization)
 1. Add tag in format `v0.0.0` matching package version (`git tag v0.0.0`)
-1. [IMPORTANT!] Push the tag to repo (`git push --tags`)
-1. Create a release on GitHub (go to tags, click three dots button and then create release). Add some release notes.
+1. [IMPORTANT!] Push the tag to the repo (`git push --tags`)
+1. Create a release on GitHub (go to tags, click the three dots button and then create release). Add some release notes.
 1. Update the repository description and the [packages list](https://membraneframework.org/guide/v0.5/packages.html).
 
 
@@ -50,8 +50,8 @@ Here are a couple of points to remember when starting development in Membrane:
 1. Checkout to the latest tag e.g. `git checkout v0.3.0`
 1. Write in README.md that package has been moved like [here](https://hexdocs.pm/membrane_element_file/readme.html)
 1. Update bugfix version in `mix.exs` e.g. from `0.3.0` to `0.3.1`
-1. Run `mix hex.publish`. Publish under `membraneframework` organization (you need an account on hex.pm added to this organization)
+1. Run `mix hex.publish`. Publish under the `membraneframework` organization (you need an account on hex.pm added to this organization)
 1. Retire package with `mix hex.retire old_package_app version_with_updated_bugifx renamed --message "Renamed to new_package_app`
-1. Don't push these changes to the github. Run `git checkout -f master`
-1. Update minor version of renamed package and release according to [Releasing a package](#releasing-a-package) section
-1. Rename GitHub repository
+1. Don't push these changes to GitHub. Run `git checkout -f master`
+1. Update minor version of the renamed package and release it according to the [Releasing a package](#releasing-a-package) section
+1. Rename the GitHub repo
