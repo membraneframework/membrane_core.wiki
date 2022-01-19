@@ -25,8 +25,13 @@ Here are a couple of points to remember when starting development in Membrane:
 * Do not force push changes to the reviewed commits - this breaks 'changes since last review' functionality on GH
 * Always remove your branch after merging the PR. It should happen automatically. If not, enable that in settings (or ask someone with permissions to do this)
 
-## Creating new plugin/repo
+## CHANGELOG maintenance
+In the `membrane_core` repository, the CHANGELOG file is maintained. There is a Github action that enforces updating that file on every PR to the `master` branch. Of course, not all changes require updates in the CHANGELOG, that's why it is possible to mark a PR with a `no-changelog` label. The label should be added to the PR during creation because unfortunately adding a label later does not re-run the check and it has to be re-run manually. To re-run the check one of the below strategies can be used:
+* `git commit --amend --no-edit && git push -f origin <branch>` - it can broke the diff shown when the reviewer wants to see "changes since the last review",
+* `git commit --allow-empty -m "trigger enforce CHANGELOG action" && git push origin <branch>` - it leaves an additional commit in the history.
 
+
+## Creating new plugin/repo
 * Each new plugin should have its own repo and hex package
 * The plugin should contain one or more elements related to the same format/protocol (e.g. H264 plugin may contain decoder, encoder and parser)
 * One plugin should only depend on at most one native library, so if you need separate libraries for decoder and encoder each should be a separate plugin
